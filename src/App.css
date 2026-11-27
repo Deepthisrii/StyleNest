@@ -1,0 +1,152 @@
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #fff;
+  color: #222;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.navbar {
+  padding: 15px 0;
+}
+
+.navbar-brand {
+  letter-spacing: 3px;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.nav-link {
+  margin-left: 12px;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #d49a70 !important;
+}
+
+.hero {
+  min-height: 450px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  background:
+    linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)),
+    url('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1600')
+    center/cover;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 65px);
+  font-weight: 700;
+}
+
+.hero p {
+  font-size: 20px;
+}
+
+section {
+  padding-top: 55px;
+  padding-bottom: 55px;
+}
+
+section h2 {
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 10px 25px rgba(0,0,0,.12);
+}
+
+.card-img-top {
+  object-fit: cover;
+}
+
+#categories .card {
+  background: #f7f2ed;
+  padding: 30px !important;
+  cursor: pointer;
+}
+
+#about {
+  background: #f7f2ed !important;
+}
+
+.btn-dark {
+  background: #222;
+  border-color: #222;
+}
+
+.btn-dark:hover {
+  background: #a66b4e;
+  border-color: #a66b4e;
+}
+
+.form-control,
+.form-select {
+  padding: 11px;
+  border-radius: 7px;
+}
+
+.auth-overlay {
+  position: fixed !important;
+  inset: 0 !important;
+  background: rgba(0,0,0,.7);
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  z-index: 99999 !important;
+  padding: 15px;
+}
+
+.auth-overlay .card {
+  width: 100%;
+  max-width: 450px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: white;
+}
+
+footer {
+  margin-top: 30px;
+  padding: 25px 10px;
+}
+
+@media (max-width: 768px) {
+  .navbar-nav {
+    align-items: flex-start !important;
+  }
+
+  .nav-link {
+    margin-left: 0;
+  }
+
+  .hero {
+    min-height: 320px;
+    padding: 30px 15px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  section {
+    padding-top: 35px;
+    padding-bottom: 35px;
+  }
+}
